@@ -9,6 +9,6 @@
     "scheduler": "node scripts/scheduler.js"
   },
   "dependencies": {
-    "puppeteer": "^25.0.0"
+    "puppeteer": "^26.0.0"
   }
 }
